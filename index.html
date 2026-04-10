@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rudra Patel | Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Animated Geometric Background Elements -->
+    <div class="bg-pattern-dots"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Rudra<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="btn-primary">Contact Me &rarr;</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="greeting"><span class="badge yellow">Hello, I'm</span></p>
+                <h1 class="main-title">Build differently.</h1>
+                <h2 class="subtitle">I'm Rudra Patel, a Computer Engineering Student & Web Development Enthusiast.</h2>
+                <p class="hero-desc">Building modern software, currently focusing on JavaScript and creating elegant web interfaces with a playful twist.</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn-primary">View My Work &rarr;</a>
+                    <a href="#skills" class="btn-secondary">My Skills</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <!-- Large yellow circle decoration behind an image or illustrative shape -->
+                <div class="hero-blob"></div>
+                <div class="hero-image-placeholder sticker-card">
+                    <span class="smiley">:-)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="section-header">
+            <h2 class="section-title">About Me
+                <svg class="squiggle" viewBox="0 0 100 10" preserveAspectRatio="none"><path d="M0,5 Q10,0 20,5 T40,5 T60,5 T80,5 T100,5" stroke="var(--accent)" stroke-width="2" fill="none"/></svg>
+            </h2>
+        </div>
+        <div class="about-grid">
+            <div class="about-text sticker-card">
+                <h3>Introduction</h3>
+                <p>I am a motivated Computer Engineering student with a keen interest in Artificial Intelligence and Machine Learning. I have a solid foundation in Python, C, C++, and web development. I am constantly building projects to apply technical skills to real-world problems.</p>
+                <div class="education-block mt-4">
+                    <h3>Education</h3>
+                    <div class="edu-item">
+                        <h4>Polytechnic Diploma in Computer Engg.</h4>
+                        <p class="edu-meta">Parul Institute of Engineering and Tech</p>
+                        <p class="edu-grade">CGPA: <span class="badge mint">9.22/10</span></p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-visual">
+                <div class="sticker-card portrait-card">
+                    <span class="portrait-text">RP</span>
+                </div>
+                <div class="confetti triangle"></div>
+                <div class="confetti circle"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section" id="skills">
+        <div class="section-header">
+            <h2 class="section-title">Technical Arsenal
+                <svg class="squiggle" viewBox="0 0 100 10" preserveAspectRatio="none"><path d="M0,5 Q10,0 20,5 T40,5 T60,5 T80,5 T100,5" stroke="var(--tertiary)" stroke-width="2" fill="none"/></svg>
+            </h2>
+        </div>
+        <div class="skills-grid">
+            <span class="btn-secondary">HTML 5</span>
+            <span class="btn-secondary">CSS</span>
+            <span class="btn-secondary">JavaScript</span>
+            <span class="btn-secondary">Python</span>
+            <span class="btn-secondary">UI & UX Design</span>
+            <span class="btn-secondary">MySQL</span>
+            <span class="btn-secondary">C Programming</span>
+            <span class="btn-secondary">C++ Programming</span>
+            <span class="btn-secondary">PHP</span>
+            <span class="btn-secondary">Software Testing</span>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section" id="projects">
+        <div class="section-header">
+            <h2 class="section-title">Selected Projects
+                <svg class="squiggle" viewBox="0 0 100 10" preserveAspectRatio="none"><path d="M0,5 Q10,0 20,5 T40,5 T60,5 T80,5 T100,5" stroke="var(--secondary)" stroke-width="2" fill="none"/></svg>
+            </h2>
+        </div>
+        <div class="projects-container">
+            <!-- Project 1 -->
+            <div class="sticker-card project-card">
+                <div class="project-icon bg-violet">PDF</div>
+                <span class="project-date">Nov 2024 - Apr 2025</span>
+                <h3>PDF QA Chatbot</h3>
+                <p>A Python-based chatbot that allows users to upload PDF documents and ask questions based on the content utilizing Gemini API. Built the interface using Streamlit with vector search capabilities.</p>
+                <div class="project-tech">
+                    <span class="badge mint">Python</span>
+                    <span class="badge mint">AI/ML</span>
+                    <span class="badge mint">Streamlit</span>
+                </div>
+                <a href="https://github.com/Rudrapatel330/pdf-question-answering-chatbot" target="_blank" class="btn-secondary" style="margin-top: 1.5rem; display: inline-block; font-size: 0.9rem;">View Repository &rarr;</a>
+            </div>
+            <!-- Project 2 -->
+            <div class="sticker-card project-card featured">
+                <div class="project-icon bg-pink">ML</div>
+                <span class="project-date">Dec 2025 - Present</span>
+                <h3>Machine Fault Diagnosis</h3>
+                <p>System that detects faults based on sound analysis. Trained a Python ML model using valve sound data. Built an Android application to record audio, sending it to Hugging Face Spaces for predictions.</p>
+                <div class="project-tech">
+                    <span class="badge yellow">Python</span>
+                    <span class="badge yellow">Android</span>
+                    <span class="badge yellow">Machine Learning</span>
+                </div>
+                <a href="https://github.com/Rudrapatel330/machine-sound-diagnostics" target="_blank" class="btn-secondary" style="margin-top: 1.5rem; display: inline-block; font-size: 0.9rem;">View Repository &rarr;</a>
+            </div>
+            <!-- Project 3 -->
+            <div class="sticker-card project-card">
+                <div class="project-icon bg-blue">OS</div>
+                <span class="project-date">Dec 2025 - Present</span>
+                <h3>PureOS: Graphical OS</h3>
+                <p>A custom 64-bit graphical operating system built from scratch using C and Assembly. Features multitasking, virtual memory, high-performance window manager, and native apps.</p>
+                <div class="project-tech">
+                    <span class="badge mint">C</span>
+                    <span class="badge mint">Assembly</span>
+                    <span class="badge mint">OS Dev</span>
+                </div>
+                <a href="https://github.com/Rudrapatel330/PureOS" target="_blank" class="btn-secondary" style="margin-top: 1.5rem; display: inline-block; font-size: 0.9rem;">View Repository &rarr;</a>
+            </div>
+            <!-- Project 4 -->
+            <div class="sticker-card project-card">
+                <div class="project-icon bg-pink">WEB</div>
+                <span class="project-date">Apr 2026</span>
+                <h3>Raman Web Experience</h3>
+                <p>A highly interactive, stylized 2D vector-themed culinary website. Built entirely with vanilla technologies, featuring cinematic scroll-scrubbing video playback, floating navigation, and bold hand-drawn interface aesthetics.</p>
+                <div class="project-tech">
+                    <span class="badge mint">HTML5</span>
+                    <span class="badge mint">CSS3</span>
+                    <span class="badge mint">Vanilla JS</span>
+                </div>
+                <a href="https://raman-website-three.vercel.app/" target="_blank" class="btn-secondary" style="margin-top: 1.5rem; display: inline-block; font-size: 0.9rem;">Visit Live Site &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer & Contact -->
+    <footer class="section" id="contact">
+        <div class="footer-card sticker-card">
+            <div class="footer-cta">
+                <h2>Let's build something amazing.</h2>
+                <a href="mailto:2403396160326@paruluniversity.ac.in" class="btn-primary large">Say Hello &rarr;</a>
+            </div>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span>Email</span>
+                    <p>2403396160326@paruluniversity.ac.in</p>
+                </div>
+                <div class="contact-item">
+                    <span>Phone</span>
+                    <p>+91 9429156703</p>
+                </div>
+                <div class="contact-item">
+                    <span>Location</span>
+                    <p>Vadodara</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP / ScrollTrigger Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
