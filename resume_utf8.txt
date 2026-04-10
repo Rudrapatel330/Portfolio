@@ -1,0 +1,65 @@
+Rudra Patel
+2403396160326@paruluniversity.ac.in  |  +91 9429156703  | Vadodara
+CAREER OBJECTIVE
+Motivated Computer Engineering student interested in Artificial Intelligence and Machine Learning, with basic knowledge of Python and
+web development. Seeking an internship to learn AI/ML concepts, gain hands-on experience, and apply technical skills
+EDUCATION
+Polytechnic Diploma in Computer Engineering, Computer Science & Engineering 2024 - 2027
+Parul Institute Of Engg. And Tech
+Diploma, Computer Science & Engineering 2024 - 2027
+Parul Institute Of Engg. And Tech
+CGPA: 9.22/10
+TRAININGS / CERTIFICATIONS
+Pandas With Python
+Dec 2025 - Present
+Self Learning/online Platform, Virtual
+Currently learning the basics of Pandas in Python, including introduction to data frames and simple data operations.
+Practicing with small examples to understand data handling concepts.
+PORTFOLIO
+GitHub link  ↗
+PROJECTS
+PDF-Based Question Answering Chatbot Using
+Python  ↗ 
+Nov 2024 - Apr 2025
+Developed a Python-based chatbot that allows users to upload
+PDF documents and ask questions based on the content. The
+system analyzes the uploaded PDF and generates relevant
+answers using the Gemini API. Implemented document loading,
+text splitting, embeddings, and vector search to improve
+response accuracy. Built the interface using Streamlit for easy
+interaction.Machine Fault Diagnosis Using Sound Analysis  ↗ 
+Dec 2025 - Present
+Developed a machine diagnostics system that detects faults
+based on sound analysis. Trained a Python-based machine
+learning model using valve sound data only. Built an Android
+application that sends recorded .wav audio files to a server,
+where the model analyzes the sound and predicts whether a
+fault is present or not. Used Hugging Face Spaces to deploy and
+run the Python prediction code.
+PureOS: Custom x86-64 Graphical Operating
+System  ↗ 
+Dec 2025 - Present
+1.-Developed a custome 64-bit graphical operating system
+from scratch using C and Assembly
+2.-Implemented a multitasking kernel with virtual memory
+management,task scheduling, and system calls.
+3.-Built a native TCP/IP networking stack and integrated TLS
+1.2 for secure internet communication.
+4.-Created a high-performance window manager with
+advanced visual effect and round-window support
+5.-Developed a suit of 15+ native application including a Web
+Browser,Mail Client,and Terminal.
+6.-Wrote hardware drivers for networking, storage, and USB
+devices(Keyboard, Mouse, Camara).
+SKILLS
+Page - 1/2
+
+•  Python •  UI & UX Design •  HTML 5
+•  CSS •  JavaScript •  MySQL
+•  HTML •  Software Testing •  C Programming
+•  C++ Programming •  PHP
+EXTRA CURRICULAR ACTIVITIES
+Actively involved in self-learning of AI/ML and Python through online resources. Built small projects with the help of AI tools, including a
+machine fault diagnosis system using sound analysis. Have basic knowledge of web and Android app development
+Page - 2/2
+
